@@ -34,7 +34,7 @@ export function Header() {
                 className={cn(
                   "rounded-full px-4 py-2 text-sm font-medium transition-colors",
                   isActive
-                    ? "bg-[var(--color-charcoal)] text-white"
+                    ? "bg-(--color-cream) text-(--color-charcoal) ring-1 ring-(--color-border)"
                     : "text-[var(--color-charcoal)] hover:bg-[var(--color-sand)]",
                 )}
               >

@@ -10,7 +10,7 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          "bg-[var(--color-charcoal)] text-white hover:bg-[#3a312d] focus-visible:ring-[var(--color-clay)]",
+          "bg-(--color-cream) text-(--color-charcoal) ring-1 ring-(--color-border) hover:bg-(--color-sand) focus-visible:ring-(--color-clay)",
         secondary:
           "border border-[var(--color-charcoal)] text-[var(--color-charcoal)] hover:bg-[var(--color-charcoal)] hover:text-[var(--color-cream)] focus-visible:ring-[var(--color-charcoal)]",
         ghost:

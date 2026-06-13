@@ -78,8 +78,7 @@ export const siteConfig = {
       name: "The Arch Kitchen Promise",
       role: "Fresh Ingredients, Honest Cooking, Consistent Taste",
       bio: "Every plate at The Arch is prepared fresh with careful prep, balanced spices, and strict hygiene standards so families can enjoy dependable flavor at every visit.",
-      image:
-        "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1200&q=80",
+      image: "/ranjan-kumar.webp",
     },
     values: [
       "Consistent quality and taste from kitchen to table",

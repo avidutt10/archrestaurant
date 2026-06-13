@@ -37,7 +37,7 @@ export function MenuBrowser() {
               type="button"
               className={`rounded-full border px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] transition-colors ${
                 isActive
-                  ? "border-[var(--color-charcoal)] bg-[var(--color-charcoal)] text-white"
+                  ? "border-(--color-border) bg-(--color-cream) text-(--color-charcoal)"
                   : "border-[var(--color-border)] bg-white text-[var(--color-muted)] hover:border-[var(--color-clay)] hover:text-[var(--color-charcoal)]"
               }`}
               onClick={() => toggleTag(option.value)}
